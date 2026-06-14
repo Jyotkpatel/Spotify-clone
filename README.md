@@ -12,24 +12,6 @@ A simple Spotify-style web music player built with HTML, CSS, and JavaScript. It
 - Volume and mute controls
 - Mobile sidebar menu
 
-## Project Structure
-
-```text
-spotify clone/
-├── css/
-│   ├── style.css
-│   └── utility.css
-├── img/
-│   └── icons and app images
-├── js/
-│   └── script.js
-├── songs/
-│   └── playlist folders
-├── favicon.ico
-├── index.html
-└── README.md
-```
-
 ## How To Run
 
 This project should be run with a local server so the browser can load playlist files correctly.
@@ -39,12 +21,6 @@ This project should be run with a local server so the browser can load playlist 
 
 ```powershell
 python -m http.server 5500
-```
-
-3. Open this URL in your browser:
-
-```text
-http://localhost:5500/
 ```
 
 ## How To Add Songs
@@ -67,37 +43,12 @@ Supported formats:
 
 After adding songs, refresh the browser. The songs will appear in the playlist list when you click that playlist card.
 
-## How To Add A New Playlist
-
-1. Create a new folder inside `songs/`.
-2. Add a `cover.jpg` image.
-3. Add an `info.json` file.
-4. Add your audio files.
-5. Add the playlist details in `js/script.js` inside the `library` array.
-
-Example `info.json`:
-
-```json
-{
-  "title": "My Playlist",
-  "description": "My favorite songs"
-}
-```
-
-Example folder:
-
-```text
-songs/My Playlist/
-├── cover.jpg
-├── info.json
-└── my-song.mp3
-```
 
 ## Notes
 
 - The demo beep files are ignored by the player.
 - Use real song files for actual music playback.
-- Keep file names simple when possible, for example `my-song.mp3`.
+- Keep file names simple when possible, for example.
 
 ## Tech Stack
 
